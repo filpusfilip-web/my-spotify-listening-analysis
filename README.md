@@ -3,6 +3,7 @@ Analysis of my spotify listening history.
 
 ## Key Findings
 
+
 ## Data
 
 My personal [Spotify Extended Streaming History](https://www.spotify.com/account/privacy/), requested from Spotify: 561,021 streams starting in 2015. Each row is one stream.
@@ -33,6 +34,8 @@ The 43 original JSON files were merged into one newline-delimited JSON file with
 - **Time period:** from December 2015 to December 20, 2026. 2015 only covers one week, so it is not comparable with other years.
 - **Total music listening time:** 12,271 hours, or about 511 full days.
 - **Variety:** 46,635 unique tracks by 17,354 unique artists. A track is counted as a unique combination of artist and track name, since the same song can have several Spotify IDs.
+- **Short streams:** 57.2% of streams are shorter than 30 seconds, but they account for only 2.4% of the listening time. Artists and tracks are therefore ranked by hours played, not by number of streams.
+- **Skips:** The `skipped` column is not reliable before 2023. It shows 0% skips for 2017–2021, even though 39–70% of streams in those years were shorter than 30 seconds. Streams under 30 seconds are therefore used to compare skipping behaviour over time.
 
 
 ## Questions
