@@ -2,6 +2,7 @@
 Analysis of my spotify listening history.
 
 ## Key Findings
+
 ## Data
 
 My personal [Spotify Extended Streaming History](https://www.spotify.com/account/privacy/), requested from Spotify: 561,021 streams starting in 2015. Each row is one stream.
@@ -23,7 +24,9 @@ The 43 original JSON files were merged into one newline-delimited JSON file with
 | `skipped` | BOOLEAN | Whether the track was skipped |
 
 ## Data Quality
-
+- **Missing values:** 3,129 of 561,021 rows (0.56%) have no track, artist, album or URI. They account for 7.9% of the total listening time and average about 20 minutes each, which strongly suggests podcasts or audiobooks. These rows are excluded from the analysis.
+- **Time period:** December 25, 2015 to December 20, 2026. 2015 only covers one week, so it is not comparable with other years.
+- **Total music listening time:** 12,273 hours, or about 511 full days.
 
 
 ## Questions
@@ -47,8 +50,19 @@ The 43 original JSON files were merged into one newline-delimited JSON file with
 7. Which artists did I listen to a lot but then stop playing?
 8. How long are my listening sessions, and how has their length changed over the years?
 
-## Results & Analysis
+## Results and Analysis
 
+### Question 1. Who are my top 10 artists?
+
+| Artist | Hours | Share of total |
+|---|---|---|
+| ... | ... | ... |
+
+**Result:** One sentence that answers the question.
+
+**Analysis:** What does it mean, and why might it look this way?
+
+[View query](queries/01_top_artists.sql)
 ## Limitations
 
 
