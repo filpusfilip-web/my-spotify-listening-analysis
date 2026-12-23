@@ -1,7 +1,7 @@
 # my-spotify-listening-analysis
 Analysis of my spotify listening history.
 
-
+## Key Findings
 ## Data
 
 My personal [Spotify Extended Streaming History](https://www.spotify.com/account/privacy/), requested from Spotify: 561,021 streams starting in 2015. Each row is one stream.
@@ -21,3 +21,35 @@ The 43 original JSON files were merged into one newline-delimited JSON file with
 | `reason_end` | STRING | Why the stream ended |
 | `shuffle` | BOOLEAN | Whether shuffle was on |
 | `skipped` | BOOLEAN | Whether the track was skipped |
+
+## Data Quality
+
+
+
+## Questions
+
+"Top 10 artists" always means the ten artists I have listened to for the most hours.
+
+### My top 10 artists
+
+1. Who are my top 10 artists, how many hours have I listened to each, and what share of my total listening time do they make up?
+2. What is my most played track by each top 10 artist, measured in listening time, and what share of that artist's total does it account for?
+3. When did I first and last listen to each top 10 artist, and how many days have passed since the last time?
+
+### Beyond the top 10
+
+4. Which tracks by other artists have more listening time than the top track of at least one top 10 artist?
+5. Which artists outside the top 10 have I played more unique tracks by than at least one top 10 artist?
+
+### Changes over time
+
+6. Which artist did I listen to the most each year from 2015 to 2026?
+7. Which artists did I listen to a lot but then stop playing?
+8. How long are my listening sessions, and how has their length changed over the years?
+
+## Results & Analysis
+
+## Limitations
+
+
+
