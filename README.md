@@ -63,17 +63,48 @@ All questions use the cleaned view `streams_clean`. Any additional filters are s
 
 ## Results and Analysis
 
-### Question 1. Who are my top 10 artists?
+### Question 1. Who are my top 10 artists, and what share of my total listening time do they make up?
 
-| Artist | Hours | Share of total |
-|---|---|---|
-| ... | ... | ... |
+| Artist | Streams | Hours | Share of total |
+|---|---|---|---|
+| Post Malone | 20,916 | 601.1 | 4.90% |
+| Khalid | 11,761 | 363.0 | 2.96% |
+| Avicii | 9,724 | 245.7 | 2.00% |
+| Drake | 5,308 | 143.7 | 1.17% |
+| Two Door Cinema Club | 3,045 | 125.7 | 1.02% |
+| Kygo | 5,081 | 124.8 | 1.02% |
+| The Weeknd | 4,669 | 121.4 | 0.99% |
+| Empire Of The Sun | 3,010 | 111.2 | 0.91% |
+| Calvin Harris | 4,733 | 110.0 | 0.90% |
+| Queen | 4,148 | 102.0 | 0.83% |
 
-**Result:** One sentence that answers the question.
+**Together, the top 10 make up 16.7% of my total listening time.**
 
-**Analysis:** What does it mean, and why might it look this way?
+**Analysis:** Ten of 17,354 artists account for about one sixth of my listening time. Post Malone stands out with 601 hours, 66% more than Khalid in second place. Ranking by hours instead of streams matters: Two Door Cinema Club is fifth by hours but only ninth of these ten by number of streams, because I listen longer each time (about 2.5 minutes per stream, compared with 1.7 for Post Malone).
 
 [View query](queries/01_top_artists.sql)
+
+
+### Question 2. What is my most played track by each top 10 artist, and what share of that artist's total does it account for?
+
+| Artist | Track | Hours | Share of artist |
+|---|---|---|---|
+| Post Malone | Stay | 42.1 | 7.0% |
+| Drake | Passionfruit | 37.7 | 26.2% |
+| Two Door Cinema Club | Undercover Martyn | 33.0 | 26.3% |
+| Khalid | Better | 30.2 | 8.3% |
+| Avicii | All You Need Is Love | 25.6 | 10.4% |
+| Empire Of The Sun | Friends | 19.9 | 17.9% |
+| Calvin Harris | Pray to God (feat. HAIM) | 14.2 | 12.9% |
+| Queen | Somebody To Love - Remastered 2011 | 13.7 | 13.4% |
+| The Weeknd | Rockin' | 12.9 | 10.7% |
+| Kygo | Stay (feat. Maty Noyes) | 12.5 | 10.0% |
+
+**Result:** 
+
+**Analysis:** My most played track, "Stay" by Post Malone, makes up only 7% of my time with the artist, which is supported by the results in 01 I listen broadly across the catalogue. Drake and Two Door Cinema Club show the opposite pattern: a single track accounts for more than a quarter of my listening. Different versions of a song, such as remasters, are counted as separate tracks.
+
+
 ## Limitations
 
 
