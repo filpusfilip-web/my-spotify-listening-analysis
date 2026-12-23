@@ -3,6 +3,7 @@ Analysis of my spotify listening history.
 
 ## Key Findings
 
+## Method
 
 ## Data
 
