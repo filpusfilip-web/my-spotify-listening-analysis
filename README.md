@@ -37,6 +37,8 @@ The 43 original JSON files were merged into one newline-delimited JSON file with
 - **Short streams:** 57.2% of streams are shorter than 30 seconds, but they account for only 2.4% of the listening time. Artists and tracks are therefore ranked by hours played, not by number of streams.
 - **Skips:** The `skipped` column is not reliable before 2023. It shows 0% skips for 2017–2021, even though 39–70% of streams in those years were shorter than 30 seconds. Streams under 30 seconds are therefore used to compare skipping behaviour over time.
 
+All questions use the cleaned view `streams_clean`. Any additional filters are stated under each question.
+
 
 ## Questions
 
