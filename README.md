@@ -53,7 +53,7 @@ All questions use the cleaned view `streams_clean`. Any additional filters are s
 
 ### Beyond the top 10
 
-4. Which tracks by other artists have more listening time than the top track of at least one top 10 artist?
+4. Which songs by artists outside my top 10 have more listening time than the weakest top track in the top 10?
 5. Which artists outside the top 10 have I played more unique tracks by than at least one top 10 artist?
 
 ### Changes over time
