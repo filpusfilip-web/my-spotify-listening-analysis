@@ -109,7 +109,7 @@ View queries: [top 10 artists](queries/01a_top_artists.sql) · [combined share](
 | The Weeknd | Rockin' | 12.9 | 10.7% |
 | Kygo | Stay (feat. Maty Noyes) | 12.5 | 10.0% |
 
-**Analysis:** My most played track, "Stay" by Post Malone, makes up only 7% of my time with the artist, which is supported by the results in 01 I listen broadly across the catalogue. Drake and Two Door Cinema Club show the opposite pattern: a single track accounts for more than a quarter of my listening. Different versions of a song, such as remasters, are counted as separate tracks.
+**Analysis:** My most played track, "Stay" by Post Malone, makes up only 7% of my time with the artist, which suggests that I listen broadly across the catalogue. Khalid is similar at 8%. Drake and Two Door Cinema Club show the opposite pattern: a single track accounts for more than a quarter of my listening. Different versions of a song, such as remasters, are counted as separate tracks.
 
 [View query](queries/02_top_tracks.sql)
 
@@ -175,7 +175,7 @@ Only streams of at least 30 seconds count as a listen. Days are counted to the l
 
 Only streams of at least 30 seconds are counted. 16 artists are above the threshold. The table shows the 10 with the most unique tracks.
 
-**Analysis:** Lofi Fruits Music is far ahead, with about 190 more unique tracks than Michael Jackson in second place. The main reason is that I play background music when I study. I prefer music I do not recognize, since it helps me stay focused.
+**Analysis:** Lofi Fruits Music is far ahead, with about 190 more unique tracks than Michael Jackson in second place. The main reason is that I used it as background music when I studied. I preferred music I did not recognize, since it helped me stay focused.
 
 [View query](queries/05_most_diverse_stream_outside_top10.sql)
 
@@ -241,7 +241,7 @@ Artists with at least 10 hours in total and no stream of 30 seconds or more duri
 
 A new session starts after a pause of more than 10 minutes. Pauses are not included in the length. 2026 covers data up to December 20.
 
-**Analysis:** The average is longer than the median every year, which suggests that a few very long sessions raise it. 2020 stands out: compared with 2017 there were about 230 fewer sessions, and the median was almost 30 minutes shorter. As I remember it, I used YouTube more for music in 2020, which is probably the main reason.
+**Analysis:** My sessions were longest in 2016 and 2017, with a median of 34–37 minutes. Since 2018 the median has stayed between 16 and 26 minutes, except in 2020, when it dropped to 4.7. There were also about 230 fewer sessions in 2020 than in 2017. As I remember it, I used YouTube more for music that year, which is probably the main reason. The average is longer than the median every year, which suggests that a few very long sessions raise it.
 
 [View query](queries/08_sessions_length.sql)
 
