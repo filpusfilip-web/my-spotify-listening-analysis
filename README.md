@@ -230,6 +230,8 @@ Artists with at least 10 hours in total and no stream of 30 seconds or more duri
 
 ### Question 8. How long are my listening sessions, and how has their length changed over the years?
 
+![Bar chart of my median listening session in minutes per year: 2016 37.0, 2017 34.2, 2018 22.4, 2019 22.1, 2020 4.7, 2021 16.3, 2022 21.0, 2023 24.7, 2024 26.1, 2025 21.4, 2026 16.4 (data up to December 20).](images/08_median_session_length.png)
+
 | Year | Sessions | Median length (min) | Average length (min) |
 |---|---|---|---|
 | 2016 | 386 | 37.0 | 54.7 |
