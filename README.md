@@ -256,7 +256,8 @@ A new session starts after a pause of more than 10 minutes. Pauses are not inclu
 
 ## How to reproduce
 1. Request your *Extended streaming history* from Spotify's privacy settings.
-2. Place [`convert.py`](convert.py) in the same folder as the JSON files and run it. It creates `streams.jsonl`, with one stream per row and without IP address and country.3. Load the file into BigQuery as `my_listening.streams_raw`.
+2. Place [`convert.py`](convert.py) in the same folder as the JSON files and run it. It creates `streams.jsonl`, with one stream per row and without IP address and country.
+3. Load the file into BigQuery as `my_listening.streams_raw`.
 4. Run [`00d_streams_clean.sql`](queries/00d_streams_clean.sql) to create the cleaned view.
 5. Run the queries for questions 1–8.
 
