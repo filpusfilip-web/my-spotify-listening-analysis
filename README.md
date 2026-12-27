@@ -89,7 +89,7 @@ View queries: [overview](queries/00a_Overview.sql) · [short streams](queries/00
 
 **Together, the top 10 make up 16.7% of my total listening time.**
 
-**Analysis:** Ten of 17,354 artists account for about one sixth of my listening time. Post Malone stands out with 601 hours, 66% more than Khalid in second place. Ranking by hours instead of streams matters: Two Door Cinema Club is fifth by hours but only ninth of these ten by number of streams, because I listen longer each time (about 2.5 minutes per stream, compared with 1.7 for Post Malone).
+**Analysis:** Ten of 17,354 artists account for about one sixth of my listening time. Post Malone stands out with 601 hours, 66% more than Khalid in second place. Ranking by hours instead of streams matters: Two Door Cinema Club is fifth by hours but only ninth of these ten by number of streams, because I listen longer each time (about 2.5 minutes per stream, compared with 1.7 for Post Malone). The same applies to Empire Of The Sun, which has the fewest streams in the top 10 but ranks eighth by hours.
 
 View queries: [top 10 artists](queries/01a_top_artists.sql) · [combined share](queries/01b_cumulative_share.sql)
 
@@ -108,8 +108,6 @@ View queries: [top 10 artists](queries/01a_top_artists.sql) · [combined share](
 | Queen | Somebody To Love - Remastered 2011 | 13.7 | 13.4% |
 | The Weeknd | Rockin' | 12.9 | 10.7% |
 | Kygo | Stay (feat. Maty Noyes) | 12.5 | 10.0% |
-
-**Result:** 
 
 **Analysis:** My most played track, "Stay" by Post Malone, makes up only 7% of my time with the artist, which is supported by the results in 01 I listen broadly across the catalogue. Drake and Two Door Cinema Club show the opposite pattern: a single track accounts for more than a quarter of my listening. Different versions of a song, such as remasters, are counted as separate tracks.
 
@@ -133,7 +131,7 @@ View queries: [top 10 artists](queries/01a_top_artists.sql) · [combined share](
 
 Only streams of at least 30 seconds count as a listen. Days are counted to the last date in the data, December 20, 2026.
 
-**Analysis:**
+**Analysis:** Nine of my top 10 artists were played within the last week of the data, so they are still relevant to my listening habits today. The exception is Queen, last played 121 days earlier. Six of the ten first appear in late 2015 or early 2016, when the data begins, and all of them before 2019. My top two, Post Malone and Khalid, first appear within a month of each other in 2017.
 
 [View query](queries/03_first_last_listen.sql)
 
@@ -155,7 +153,7 @@ Only streams of at least 30 seconds count as a listen. Days are counted to the l
 
 55 songs are above the threshold. The table shows the 10 most played.
 
-**Analysis:**
+**Analysis:** The weakest top track is "Stay" by Kygo at 12.5 hours, and 55 songs by other artists exceed it. "Redbone" by Childish Gambino (36.5 hours) would rank third among the top tracks in question 2, even though the artist is outside my top 10.
 
 [View query](queries/04_songs_outside_top10.sql)
 
@@ -177,7 +175,7 @@ Only streams of at least 30 seconds count as a listen. Days are counted to the l
 
 Only streams of at least 30 seconds are counted. 16 artists are above the threshold. The table shows the 10 with the most unique tracks.
 
-**Analysis:**
+**Analysis:** Lofi Fruits Music is far ahead, with about 190 more unique tracks than Michael Jackson in second place. The main reason is that I play background music when I study. I prefer music I do not recognize, since it helps me stay focused.
 
 [View query](queries/05_most_diverse_stream_outside_top10.sql)
 
@@ -200,7 +198,7 @@ Only streams of at least 30 seconds are counted. 16 artists are above the thresh
 
 2026 covers data up to December 20.
 
-**Analysis:**
+**Analysis:** Post Malone was my most played artist for seven years in a row (2018–2024), after I first listened to him in 2017. Khalid, my second most played artist overall, took over in 2025 and 2026. The hours for the top artist rose until 2019, dropped sharply in 2020, peaked at 120 hours in 2023 and have fallen every year since.
 
 [View query](queries/06_most_listened_2016_2026.sql)
 
@@ -220,7 +218,7 @@ Only streams of at least 30 seconds are counted. 16 artists are above the thresh
 
 Artists with at least 10 hours in total and no stream of 30 seconds or more during 2026 (data up to December 20).
 
-**Analysis:**
+**Analysis:** None of my top 10 artists are on the list. "A lot" is relative: the limit is 10 hours, while Post Malone has over 600. Dree Low and Blandade Känslor stand out, since I last played them in 2021. As I remember it, Dree Low's music was removed from Spotify, so I may not have stopped by choice. Lofi Fruits Music, which has the most unique tracks in question 5, is also on the list. I used it to focus while studying but lost interest in it, and last played it in December 2025.
 
 [View query](queries/07_artists_i_stopped_playing.sql)
 
@@ -243,7 +241,7 @@ Artists with at least 10 hours in total and no stream of 30 seconds or more duri
 
 A new session starts after a pause of more than 10 minutes. Pauses are not included in the length. 2026 covers data up to December 20.
 
-**Analysis:**
+**Analysis:** The average is longer than the median every year, which suggests that a few very long sessions raise it. 2020 stands out: compared with 2017 there were about 230 fewer sessions, and the median was almost 30 minutes shorter. As I remember it, I used YouTube more for music in 2020, which is probably the main reason.
 
 [View query](queries/08_sessions_length.sql)
 
