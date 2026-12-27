@@ -4,6 +4,10 @@ An SQL analysis of my own Spotify history from December 2015 to December 2026: 5
 
 ## Key Findings
 
+- **I stay loyal to my favorite artists.** All of my top 10 artists first appear before 2019, and nine of them were still played in the last week of the data. Post Malone was my most played artist seven years in a row.
+- **My sessions are similar from year to year.** Since 2018 the median session has been 16–26 minutes. The exception is 2020, when it dropped to 4.7 minutes, probably because I used YouTube more for music.
+- **I skip a lot, but it takes almost no time.** 57% of my streams are shorter than 30 seconds, but they make up only 2.4% of my listening time. I often look for a specific artist or mood, so a skip usually means "not right now" rather than "I don't like this song".
+
 ## Method
 - **Listening time over streams:** Artists and tracks are ranked by hours played, since 57% of all streams are shorter than 30 seconds but make up only 2.4% of the listening time.
 - **30-second limit:** Questions 3, 5 and 7 only count streams of at least 30 seconds as an actual listen, so that quick skips are ignored.
