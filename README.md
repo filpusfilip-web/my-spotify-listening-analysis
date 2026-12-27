@@ -4,6 +4,10 @@ Analysis of my spotify listening history.
 ## Key Findings
 
 ## Method
+- **Listening time over streams:** Artists and tracks are ranked by hours played, since 57% of all streams are shorter than 30 seconds but make up only 2.4% of the listening time.
+- **30-second limit:** Questions 3, 5 and 7 only count streams of at least 30 seconds as an actual listen, so that quick skips are ignored.
+- **Sessions:** A new session starts after a pause of more than 10 minutes. The median is the main measure, since a few very long sessions raise the average.
+- **SQL techniques:** CTEs, window functions, correlated subqueries, EXISTS / NOT EXISTS, conditional aggregation and sessionization.
 
 ## Data
 
@@ -245,9 +249,20 @@ A new session starts after a pause of more than 10 minutes. Pauses are not inclu
 
 
 ## Limitations
+- The data comes from one person, so the results cannot be generalized to other Spotify users.
+- 2015 only covers one week and 2026 ends on December 20, so these years are not fully comparable with the others.
+- The data shows what was played, not why. Background listening counts the same as active listening.
+- Different versions of a song, such as remasters, are counted as separate tracks.
+- The 10-hour limit (question 7) and the 10-minute pause (question 8) are my own choices. Other limits would give different results.
 
 ## How to reproduce
+1. Request your *Extended streaming history* from Spotify's privacy settings.
+2. Convert the JSON files to one newline-delimited JSON file (one stream per row).
+3. Load the file into BigQuery as `my_listening.streams_raw`.
+4. Run [`00d_streams_clean.sql`](queries/00d_streams_clean.sql) to create the cleaned view.
+5. Run the queries for questions 1–8.
 
+The raw data is not included for privacy reasons.
 
 
 
