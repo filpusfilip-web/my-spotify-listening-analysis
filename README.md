@@ -1,5 +1,6 @@
-# my-spotify-listening-analysis
-Analysis of my spotify listening history.
+# 11 Years of My Spotify Listening
+
+An SQL analysis of my own Spotify history from December 2015 to December 2026: 556,987 streams and 12,271 hours of music. I explore my favorite artists, how my listening has changed over the years, and how long I listen at a time. Built in Google BigQuery.
 
 ## Key Findings
 
