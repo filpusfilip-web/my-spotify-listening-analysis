@@ -28,4 +28,5 @@ first_listen,
 recent_listen,
 DATE_DIFF((SELECT MAX(CAST(ts AS DATE)) FROM my_listening.streams_clean WHERE ms_played >= 30000), 
   recent_listen, DAY) AS days_since_last
-FROM top10_artist;
+FROM top10_artist
+ORDER BY hours DESC;
