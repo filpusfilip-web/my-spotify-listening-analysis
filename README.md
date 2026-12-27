@@ -31,6 +31,8 @@ The 43 original JSON files were merged into one newline-delimited JSON file with
 - **Missing values:** 3,129 of 561,021 rows (0.56%) have no track, artist, album or URI. They account for 7.9% of the total listening time and average about 20 minutes each, which strongly suggests podcasts or audiobooks. These rows are excluded from the analysis.
 - **Duplicates:** 905 surplus rows (0.16%) had the same timestamp, track and playing time as another row. One copy of each was kept. After cleaning, 556,987 streams remain.
 
+View query: [create `streams_clean`](queries/00d_streams_clean.sql)
+
 **The cleaned data**
 - **Time period:** from December 2015 to December 20, 2026. 2015 only covers one week, so it is not comparable with other years.
 - **Total music listening time:** 12,271 hours, or about 511 full days.
