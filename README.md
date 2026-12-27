@@ -7,7 +7,6 @@ An SQL analysis of my own Spotify history from December 2015 to December 2026: 5
 - **I stay loyal to my favorite artists.** All of my top 10 artists first appear before 2019, and nine of them were still played in the last week of the data. Post Malone was my most played artist seven years in a row.
 - **My sessions are similar from year to year.** Since 2018 the median session has been 16–26 minutes. The exception is 2020, when it dropped to 4.7 minutes, probably because I used YouTube more for music.
 - **I skip a lot, but it takes almost no time.** 57% of my streams are shorter than 30 seconds, but they make up only 2.4% of my listening time. I often look for a specific artist or mood, so a skip usually means "not right now" rather than "I don't like this song".
-- **What does this mean for Spotify?**
 
 ## Method
 - **Listening time over streams:** Artists and tracks are ranked by hours played, since 57% of all streams are shorter than 30 seconds but make up only 2.4% of the listening time.
@@ -251,6 +250,11 @@ A new session starts after a pause of more than 10 minutes. Pauses are not inclu
 
 [View query](queries/08_sessions_length.sql)
 
+## What This Could Mean for Spotify
+
+- **Long-form music could help keep listeners.** In 2020 my median session dropped to 4.7 minutes. As I remember it, I had moved much of my listening to YouTube, for livestreams and long music mixes. If other users do the same, there could be business value in continuous formats such as long mixes, radio-style segments or live sets.
+- **How to test it:** Find users whose listening time drops sharply without them cancelling, ask where they listen instead, and A/B test whether long-form formats bring them back.
+- **A skip is not always a dislike.** I often skip because I am looking for a specific artist or mood. Several quick skips in a row could be a signal to suggest a different mood, rather than to downrank each song.
 
 ## Limitations
 - The data comes from one person, so the results cannot be generalized to other Spotify users.
