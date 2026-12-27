@@ -9,7 +9,7 @@ LOGIC
 
 NOTES
 - Only streams of at least 30 seconds count as played. The top 10 ranking uses all streams.
-- X artists are above the threshold. Y have more unique tracks than every top 10 artist (MAX instead of MIN).
+- 16 artists are above the threshold. 1 have more unique tracks than every top 10 artist (MAX instead of MIN).
 */
 WITH top10_artist AS(
   SELECT --From 01 query
