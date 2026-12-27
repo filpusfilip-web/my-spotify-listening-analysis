@@ -40,6 +40,8 @@ The 43 original JSON files were merged into one newline-delimited JSON file with
 
 All questions use the cleaned view `streams_clean`. Any additional filters are stated under each question.
 
+View queries: [overview](queries/00a_Overview.sql) · [short streams](queries/00b_short_streams.sql) · [skips by year](queries/00c_skipped_by_year.sql)
+
 
 ## Questions
 
@@ -83,7 +85,7 @@ All questions use the cleaned view `streams_clean`. Any additional filters are s
 
 **Analysis:** Ten of 17,354 artists account for about one sixth of my listening time. Post Malone stands out with 601 hours, 66% more than Khalid in second place. Ranking by hours instead of streams matters: Two Door Cinema Club is fifth by hours but only ninth of these ten by number of streams, because I listen longer each time (about 2.5 minutes per stream, compared with 1.7 for Post Malone).
 
-[View query](queries/01_top_artists.sql)
+View queries: [top 10 artists](queries/01a_top_artists.sql) · [combined share](queries/01b_cumulative_share.sql)
 
 
 ### Question 2. What is my most played track by each top 10 artist, and what share of that artist's total does it account for?
@@ -104,6 +106,140 @@ All questions use the cleaned view `streams_clean`. Any additional filters are s
 **Result:** 
 
 **Analysis:** My most played track, "Stay" by Post Malone, makes up only 7% of my time with the artist, which is supported by the results in 01 I listen broadly across the catalogue. Drake and Two Door Cinema Club show the opposite pattern: a single track accounts for more than a quarter of my listening. Different versions of a song, such as remasters, are counted as separate tracks.
+
+[View query](queries/02_top_tracks.sql)
+
+
+### Question 3. When did I first and last listen to each top 10 artist, and how many days have passed since the last time?
+
+| Artist | First listen | Last listen | Days since last listen |
+|---|---|---|---|
+| Post Malone | 2017-03-19 | 2026-12-19 | 1 |
+| Khalid | 2017-04-14 | 2026-12-18 | 2 |
+| Avicii | 2015-12-26 | 2026-12-20 | 0 |
+| Drake | 2015-12-25 | 2026-12-20 | 0 |
+| Two Door Cinema Club | 2017-01-03 | 2026-12-19 | 1 |
+| Kygo | 2015-12-25 | 2026-12-13 | 7 |
+| The Weeknd | 2015-12-26 | 2026-12-18 | 2 |
+| Empire Of The Sun | 2018-11-23 | 2026-12-19 | 1 |
+| Calvin Harris | 2016-01-06 | 2026-12-15 | 5 |
+| Queen | 2016-01-13 | 2026-08-21 | 121 |
+
+Only streams of at least 30 seconds count as a listen. Days are counted to the last date in the data, December 20, 2026.
+
+**Analysis:**
+
+[View query](queries/03_first_last_listen.sql)
+
+
+### Question 4. Which songs by artists outside my top 10 have more listening time than the weakest top track in the top 10?
+
+| Track | Artist | Hours |
+|---|---|---|
+| Redbone | Childish Gambino | 36.5 |
+| Just the Two of Us (feat. Bill Withers) | Grover Washington, Jr. | 30.9 |
+| Overflow (feat. Helen Tess) | smle | 27.9 |
+| 1-800-273-8255 | Logic | 26.2 |
+| Moonlight Lady | Julio Iglesias | 24.8 |
+| Taking A Walk | Trippie Redd | 23.2 |
+| Tell Me | Take/Five | 22.9 |
+| Glimpse of Us | Joji | 22.3 |
+| What Once Was | Her's | 21.8 |
+| Ocean Drive | Duke Dumont | 20.7 |
+
+55 songs are above the threshold. The table shows the 10 most played.
+
+**Analysis:**
+
+[View query](queries/04_songs_outside_top10.sql)
+
+
+### Question 5. Which artists outside the top 10 have I played more unique tracks by than at least one top 10 artist?
+
+| Artist | Unique tracks |
+|---|---|
+| Lofi Fruits Music | 263 |
+| Michael Jackson | 74 |
+| Hov1 | 66 |
+| Calmly | 65 |
+| David Guetta | 61 |
+| Veronica Maggio | 57 |
+| XXXTENTACION | 49 |
+| Kanye West | 46 |
+| Juice WRLD | 45 |
+| Metallica | 41 |
+
+Only streams of at least 30 seconds are counted. 16 artists are above the threshold. The table shows the 10 with the most unique tracks.
+
+**Analysis:**
+
+[View query](queries/05_most_diverse_stream_outside_top10.sql)
+
+
+### Question 6. Which artist did I listen to the most each year from 2016 to 2026?
+
+| Year | Artist | Hours |
+|---|---|---|
+| 2026 | Khalid | 33.2 |
+| 2025 | Khalid | 49.3 |
+| 2024 | Post Malone | 71.8 |
+| 2023 | Post Malone | 120.3 |
+| 2022 | Post Malone | 74.8 |
+| 2021 | Post Malone | 41.0 |
+| 2020 | Post Malone | 22.1 |
+| 2019 | Post Malone | 90.8 |
+| 2018 | Post Malone | 89.9 |
+| 2017 | Michael Jackson | 23.5 |
+| 2016 | The Chainsmokers | 7.9 |
+
+2026 covers data up to December 20.
+
+**Analysis:**
+
+[View query](queries/06_most_listened_2016_2026.sql)
+
+
+### Question 7. Which artists did I listen to a lot but then stop playing?
+
+| Artist | Hours | Last listen |
+|---|---|---|
+| Lofi Fruits Music | 20.1 | 2025-12-14 |
+| TheFatRat | 17.3 | 2024-10-02 |
+| ZAYN | 14.1 | 2025-01-10 |
+| Bronski Beat | 13.7 | 2025-12-10 |
+| Blandade Känslor | 11.7 | 2021-07-10 |
+| Dree Low | 10.6 | 2021-12-06 |
+| Benoît Pioulard | 10.3 | 2025-05-26 |
+| KC & The Sunshine Band | 10.2 | 2024-12-19 |
+
+Artists with at least 10 hours in total and no stream of 30 seconds or more during 2026 (data up to December 20).
+
+**Analysis:**
+
+[View query](queries/07_artists_i_stopped_playing.sql)
+
+
+### Question 8. How long are my listening sessions, and how has their length changed over the years?
+
+| Year | Sessions | Median length (min) | Average length (min) |
+|---|---|---|---|
+| 2016 | 386 | 37.0 | 54.7 |
+| 2017 | 1,332 | 34.2 | 61.0 |
+| 2018 | 1,969 | 22.4 | 45.3 |
+| 2019 | 1,568 | 22.1 | 38.6 |
+| 2020 | 1,104 | 4.7 | 24.0 |
+| 2021 | 1,253 | 16.3 | 36.1 |
+| 2022 | 1,766 | 21.0 | 39.4 |
+| 2023 | 2,234 | 24.7 | 42.4 |
+| 2024 | 2,488 | 26.1 | 42.7 |
+| 2025 | 2,124 | 21.4 | 38.6 |
+| 2026 | 1,645 | 16.4 | 36.1 |
+
+A new session starts after a pause of more than 10 minutes. Pauses are not included in the length. 2026 covers data up to December 20.
+
+**Analysis:**
+
+[View query](queries/08_sessions_length.sql)
 
 
 ## Limitations
